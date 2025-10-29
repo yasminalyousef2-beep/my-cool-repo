@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/yasmin/ENGG1410-Labs/Lab 2/output/part1launchjson'
+relocations:     []
+...
